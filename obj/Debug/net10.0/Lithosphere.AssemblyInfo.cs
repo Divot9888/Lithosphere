@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Lithosphere")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+25fe775f607eb687efca2f01ed5c9974189599f2")]
 [assembly: System.Reflection.AssemblyProductAttribute("Lithosphere")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Lithosphere")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
