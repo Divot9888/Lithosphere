@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "apa541bSYVo=",
+  "success": true,
+  "projectFilePath": "/home/winter/prg/Lithosphere/Lithosphere.csproj",
+  "expectedPackageFiles": [
+    "/home/winter/.nuget/packages/raylib-cs/6.1.1/raylib-cs.6.1.1.nupkg.sha512"
+  ],
+  "logs": []
+}
